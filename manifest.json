@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Release Picker",
+  "version": "5.2",
+  "description": "Which fits me? Automatically identify asset specs and pick the best download for your system.",
+  "author": "yinguowei",
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*/releases*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [],
+    "host_permissions": [
+    "https://github.com/*/*/releases*"
+    ]
+}
